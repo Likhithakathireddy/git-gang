@@ -1,4 +1,4 @@
-# Add Your Name Here
+# Likhitha Kathireddy
 
 Want to join the Git Gang? Just fill out the form below.
 
@@ -6,6 +6,7 @@ Want to join the Git Gang? Just fill out the form below.
 
 ## Add your entry below this line
 
-Name:
-Username:
-Message:
+Name: Likhitha Kathireddy  
+Username: LikhithaKathireddy  
+Message: Excited to join and collaborate with the Gang!
+
